@@ -6,7 +6,7 @@
 
 A free online office file converter with 33 conversions. Everything runs locally in your browser — your files are never uploaded to any server.
 
-在线使用 / Live demo: （部署后把链接填在这里 / add the deployed URL here）
+在线使用 / Live demo: https://file-converter-zxy.netlify.app/
 
 ## 功能 · Features
 
